@@ -1,4 +1,4 @@
-{% set version = "6.0.0.12" %}
+{% set version = "6.1.0.15" %}
 
 package:
   name: nvcomp
@@ -7,19 +7,19 @@ package:
 {% set arm_variant_type = arm_variant_type | default("None") %}
 {% set cuda_compiler_version = cuda_compiler_version | default("None") %}
 source:
-  - url: "https://files.pythonhosted.org/packages/12/4a/c787cbca865c4c916fb7d76ac7fdd2472dc3bd7c9553ea4bc887fd9d188e/nvidia_nvcomp_cu12-{{ version }}-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl"  # [linux and x86_64 and (cuda_compiler_version or "").startswith("12")]
-    sha256: "9a05eb1c52bfaae108f971af142068ee591e91e10d125d8227b71f2e9deb054c"  # [linux and x86_64 and (cuda_compiler_version or "").startswith("12")]
-  - url: "https://files.pythonhosted.org/packages/a5/65/0e98cd24a3361c2881268f340d419e884179d7c2f20f864bae1210a0bc7d/nvidia_nvcomp_cu12-{{ version }}-py3-none-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl"  # [linux and aarch64 and (cuda_compiler_version or "").startswith("12") and arm_variant_type == "sbsa"]
-    sha256: "91b2cfde54f9404708464a72c80944ef9fd7b3f288353335bbe7f9e469511e97"  # [linux and aarch64 and (cuda_compiler_version or "").startswith("12") and arm_variant_type == "sbsa"]
-  - url: "https://files.pythonhosted.org/packages/83/76/1d474af1c5536ce1875d601f08e1386b4bf2fc1bb5cfa6c451290dece476/nvidia_nvcomp_cu12-{{ version }}-py3-none-win_amd64.whl"  # [win and x86_64 and (cuda_compiler_version or "").startswith("12")]
-    sha256: "54e71f1a7fabd28e0fe1eb0b39cee5b68038102c5d73deea896c1d6f9a293841"  # [win and x86_64 and (cuda_compiler_version or "").startswith("12")]
+  - url: "https://files.pythonhosted.org/packages/38/84/71c028c4c67c8d544e9dac5ec900038566229ca71b5cdbad964092ca6eb8/nvidia_nvcomp_cu12-{{ version }}-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl"  # [linux and x86_64 and (cuda_compiler_version or "").startswith("12")]
+    sha256: "0470053b488bffc68a7f5dc5dc55f31277421e6e8635e9dfd7af3e2ca80f6404"  # [linux and x86_64 and (cuda_compiler_version or "").startswith("12")]
+  - url: "https://files.pythonhosted.org/packages/5b/52/8026af28e66cedc474af935dfeccb7e4028633627912ba7ca1c0e2756bd0/nvidia_nvcomp_cu12-{{ version }}-py3-none-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl"  # [linux and aarch64 and (cuda_compiler_version or "").startswith("12") and arm_variant_type == "sbsa"]
+    sha256: "ec79797b503da44f97e45e1de1f53ef775d8afe8ab5ec1840186658507235399"  # [linux and aarch64 and (cuda_compiler_version or "").startswith("12") and arm_variant_type == "sbsa"]
+  - url: "https://files.pythonhosted.org/packages/b2/73/83fdcfbbe742b251f0d9a2b241c9af766e5126e4193bd57f204ac7c769d4/nvidia_nvcomp_cu12-{{ version }}-py3-none-win_amd64.whl"  # [win and x86_64 and (cuda_compiler_version or "").startswith("12")]
+    sha256: "f77d381fa4255e9a0bf337b88d6367bf43d3f93de6a0e24795ba9b19a1428187"  # [win and x86_64 and (cuda_compiler_version or "").startswith("12")]
 
-  - url: "https://files.pythonhosted.org/packages/e4/b5/198ac6e48031b220684f08ea0c29967c86704914c84db80d13b57c61df40/nvidia_nvcomp_cu13-{{ version }}-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl"  # [linux and x86_64 and (cuda_compiler_version or "").startswith("13")]
-    sha256: "8386ba3ab6c968d001138eda0f66fe7b7a847e7241384a63232b1c2d50a79d74"  # [linux and x86_64 and (cuda_compiler_version or "").startswith("13")]
-  - url: "https://files.pythonhosted.org/packages/b3/3e/c8c482f66250ba05c04162a81bb94e6ac6336909eadb378c63acf568ec02/nvidia_nvcomp_cu13-{{ version }}-py3-none-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl"  # [linux and aarch64 and (cuda_compiler_version or "").startswith("13") and arm_variant_type == "sbsa"]
-    sha256: "2a249d72451afed47a29f05491399bffd1a31df1dc54145d8b1bcbc40d7b6d2c"  # [linux and aarch64 and (cuda_compiler_version or "").startswith("13") and arm_variant_type == "sbsa"]
-  - url: "https://files.pythonhosted.org/packages/e8/f3/a7852a994e743503f09508d1e31bde4805a579764926a1a208d6232e5c73/nvidia_nvcomp_cu13-{{ version }}-py3-none-win_amd64.whl"  # [win and x86_64 and (cuda_compiler_version or "").startswith("13")]
-    sha256: "d37d4a3873f664faa955e0c27afeacbf3b2955ef8bfc5cb29d52fe08fc8e0b6c"  # [win and x86_64 and (cuda_compiler_version or "").startswith("13")]
+  - url: "https://files.pythonhosted.org/packages/89/c5/92c2f755d14910f8c235058bcb6445b8d1e5c0432199657511bd87adfdd7/nvidia_nvcomp_cu13-{{ version }}-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl"  # [linux and x86_64 and (cuda_compiler_version or "").startswith("13")]
+    sha256: "28a7286823d91f93cf31e1ad5242c2b97d4462ed8b9797264c66a6a6119da58b"  # [linux and x86_64 and (cuda_compiler_version or "").startswith("13")]
+  - url: "https://files.pythonhosted.org/packages/d5/9f/2f54994fd8e72c80d595645f445c76d5f6d0449c97de0699b169f9a626eb/nvidia_nvcomp_cu13-{{ version }}-py3-none-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl"  # [linux and aarch64 and (cuda_compiler_version or "").startswith("13") and arm_variant_type == "sbsa"]
+    sha256: "14349747b3958d3df3a4745406deb567d59d5513092139612ef009ce2dabfddc"  # [linux and aarch64 and (cuda_compiler_version or "").startswith("13") and arm_variant_type == "sbsa"]
+  - url: "https://files.pythonhosted.org/packages/25/6f/09ddd7c65c79d66d96f395ac844de0d9ddf3352e1580cfc0474288c9035e/nvidia_nvcomp_cu13-{{ version }}-py3-none-win_amd64.whl"  # [win and x86_64 and (cuda_compiler_version or "").startswith("13")]
+    sha256: "58220904f9023f439469d1fc5529ed264eb3810206e3f313a588d70a7245f36b"  # [win and x86_64 and (cuda_compiler_version or "").startswith("13")]
 
   # Include cudart license because it is statically linked.
   - url: https://developer.download.nvidia.com/compute/cuda/redist/cuda_cudart/LICENSE.txt
